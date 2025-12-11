@@ -1,0 +1,207 @@
+@import url("https://fonts.googleapis.com/css2?family=Share+Tech&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  color: rgb(238, 238, 238);
+}
+
+body {
+  background-color: #00071d;
+  position: relative;
+  min-height: 100vh;
+  font-family: "Share Tech", sans-serif;
+}
+
+.border {
+  background-image: linear-gradient(45deg, rgb(13, 49, 168), rgb(0, 184, 184));
+  height: 600px;
+  width: 400px;
+  border-radius: 50px;
+  margin-top: 35px;
+}
+.title {
+  font-size: 35px;
+  background-image: linear-gradient(45deg, rgb(13, 49, 168), rgb(0, 184, 184));
+  color: rgb(233, 233, 233);
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  text-align: center;
+}
+
+.section1 {
+  display: flex;
+  flex-direction: column;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.alignment {
+  margin: 0 30px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.alignment2 {
+  display: flex;
+  flex-direction: column;
+  margin: 100px;
+  align-items: center;
+  gap: 50px;
+}
+
+.box {
+  height: 100px;
+  width: 300px;
+  text-align: center;
+}
+
+button {
+  height: 50px;
+  width: 200px;
+  font-size: large;
+  font-family: "Share Tech", sans-serif;
+  color: black;
+  border-radius: 20px;
+  border: #dadada00;
+}
+
+button:hover {
+  background-color: #fafafa;
+  color: rgb(0, 0, 0);
+  transform: scale(1.05);
+  transition: transform 0.5s ease, box-shadow 0.5s ease,
+    background-color 0.5s ease;
+  cursor: pointer;
+  box-shadow: -2px 2px 8px rgba(0, 0, 0, 0.603);
+}
+
+.home {
+  height: auto;
+  width: 360px;
+  align-self: center;
+  margin-top: 42px;
+  border-radius: 40px;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+nav {
+  background-color: #00071d;
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  justify-content: center;
+  gap: 50px;
+  position: relative;
+  z-index: 9999;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+nav ul li {
+  position: relative;
+}
+
+nav a {
+  display: block;
+  padding: 10px 20px;
+  margin: 5px;
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  background-color: #ffffffde;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  background-color: #e6e6e6;
+  transform: scale(1.02);
+  transition: transform 0.4s ease, box-shadow 0.4s ease,
+    background-color 0.4s ease;
+  box-shadow: -2px 2px 8px rgba(0, 0, 0, 0.274);
+  border-radius: 5px;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #e4e4e4;
+  min-width: 160px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.dropdown-menu a {
+  padding: 10px 15px;
+}
+
+.dropdown-menu a:hover {
+  background-color: #ebebeb;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+#nameinput {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 20px;
+}
+
+.textbox {
+  height: 40px;
+  margin-bottom: 20px;
+}
+
+@media (min-width: 200px) {
+  .border {
+    height: 550px;
+    width: 350px;
+  }
+  .home {
+    width: 300px;
+  }
+}
+
+@media (min-width: 900px) {
+  .border {
+    height: 600px;
+    width: 400px;
+  }
+  .home {
+    width: 300px;
+  }
+
+  p {
+    font-size: larger;
+  }
+
+  .push {
+    margin-top: 50px;
+  }
+}

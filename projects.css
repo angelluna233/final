@@ -1,0 +1,167 @@
+.side {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: -100px;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.box3 {
+  height: 100px;
+  width: 300px;
+  text-align: center;
+}
+
+.alignment3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 600px;
+}
+
+.boxes {
+  height: 300px;
+  width: 300px;
+  background-image: linear-gradient(45deg, rgb(13, 49, 168), rgb(0, 184, 184));
+  margin: 40px;
+  border-radius: 50px;
+  display: block;
+  align-items: center;
+  justify-content: center;
+}
+
+.boxes:hover {
+  transform: scale(1.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease,
+    background-color 0.4s ease;
+
+  box-shadow: -5px 5px 8px rgba(0, 0, 0, 0.274);
+}
+
+p {
+  text-align: center;
+}
+
+.about {
+  margin-top: 20px;
+  padding-bottom: 150px;
+}
+
+@media (min-width: 430px) {
+  .side {
+    display: flex;
+    flex-direction: column;
+    position: static;
+  }
+  .alignment3 {
+    margin-top: 0;
+  }
+}
+
+@media (min-width: 1230px) {
+  .box3 {
+    width: 1000px;
+  }
+
+  .side {
+    display: flex;
+    flex-direction: row;
+    position: fixed;
+  }
+  .alignment3 {
+    margin-top: 500px;
+  }
+}
+
+@media (min-width: 1024px) {
+}
+
+.center {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.masonry-gallery {
+  column-count: 4;
+  column-gap: 10px;
+  padding: 40px;
+}
+
+.masonry-gallery a {
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.masonry-gallery img {
+  width: 90%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  break-inside: avoid;
+}
+
+.masonry-gallery img:hover {
+  transform: scale(1.05);
+  transition: transform 0.5s ease, box-shadow 0.5s ease,
+    background-color 0.5s ease;
+  box-shadow: -2px 2px 8px rgba(0, 0, 0, 0.603);
+}
+
+@media (max-width: 900px) {
+  .masonry-gallery {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .masonry-gallery {
+    column-count: 1;
+  }
+}
+
+.img-icon {
+  height: auto;
+  width: 300px;
+  margin-bottom: 10px;
+}
+
+.img-icon2 {
+  margin-left: 50px;
+  margin-top: 50px;
+  margin-bottom: 65px;
+  height: auto;
+  width: 200px;
+}
+
+.seperate {
+  grid-column: 1 / -1;
+  background-color: #7a64fa4b;
+  padding: 8px;
+  text-align: center;
+  font-size: larger;
+  margin-top: 30px;
+}
+
+.gallery-item img {
+  width: 340px;
+  height: auto;
+  border: 1px solid #ccc;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+  margin: 10px;
+  transition: transform 0.2s;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.05);
+  transition: transform 0.5s ease, box-shadow 0.5s ease,
+    background-color 0.5s ease;
+  box-shadow: -2px 2px 8px rgba(0, 0, 0, 0.603);
+}
